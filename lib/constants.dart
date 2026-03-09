@@ -1,0 +1,24 @@
+import 'package:a7_chat/models/rout_model.dart';
+import 'package:flutter/material.dart';
+
+const kPrimaryColor = Color(0xff2B475E);
+const kLogo = 'assets/images/scholar0.png';
+const kWallPaper = 'assets/images/wp.jpg';
+const kMessagesCollecion = 'messages';
+const kSingleMessage = 'text';
+const kCreatedAt = 'createdAt';
+const kTextDirection = 'textDirection';
+const kUserId = 'id';
+const kUserCollection = 'users';
+const kUserEmail = 'email';
+const kUserPass = 'password';
+const kUserName = 'username';
+const kProjectName = 'AnoChat';
+const kLog = 'Login';
+const kLogPID = 'LoginPage';
+const kLogRM = RoutModel(k: 'Dont', routK: kRegPID, post: kReg);
+const kReg = 'Register';
+const kRegPID = 'RegisterPage';
+const kRegRM = RoutModel(k: 'Dont', routK: kLogPID, post: kLog);
+const kMail = 'Email';
+const kPass = 'Password';
