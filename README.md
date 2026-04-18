@@ -147,7 +147,17 @@ const String kMacosApiKey = '...';
 const String kWindowsApiKey = '...';
 ```
 
-### 3) Run the app
+### 3) Configure Android Firebase key locally
+
+Add this line to `android/local.properties` (or export it as env var `FIREBASE_ANDROID_API_KEY`):
+
+```properties
+firebase.android.apiKey=YOUR_ANDROID_FIREBASE_API_KEY
+```
+
+`android/app/google-services.json` is generated at build time from `android/app/google-services.template.json`.
+
+### 4) Run the app
 
 ```bash
 flutter run
