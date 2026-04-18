@@ -10,7 +10,7 @@ AnoChat is a Flutter + Firebase real-time chat application with authentication, 
   - Email/password login
   - Email/password registration
 - 🛂 **Registration/Login passcode gate**
-  - Access is allowed only when a password exists in Firestore `allowed` collection
+  - Access is allowed only when a passcode exists in Firestore `allowed` collection
 - 💬 **Realtime chat**
   - Firestore snapshot listener with newest messages first
 - 🧠 **State management with `flutter_bloc`**
