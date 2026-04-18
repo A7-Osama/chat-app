@@ -1,6 +1,6 @@
-# AnoChat (a7_chat)
+# a7_chat
 
-AnoChat is a Flutter + Firebase real-time chat application with authentication, registration gating, and instant message streaming via Cloud Firestore.
+a7_chat is a Flutter + Firebase real-time chat application with authentication, registration gating, and instant message streaming via Cloud Firestore.
 
 ---
 
@@ -184,7 +184,7 @@ flutter test
 
 ## 🎨 Branding & Assets
 
-- App name in UI: **AnoChat**
+- App name in UI: **a7_chat**
 - Primary color theme: `#2B475E`
 - Custom font: **Pacifico**
 - Assets:
