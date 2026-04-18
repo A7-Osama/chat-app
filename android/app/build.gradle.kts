@@ -82,7 +82,7 @@ val generateGoogleServicesJson = tasks.register("generateGoogleServicesJson") {
 }
 
 tasks.configureEach {
-    if (name.startsWith("process") && name.endsWith("GoogleServices")) {
+    if (name in setOf("processDebugGoogleServices", "processProfileGoogleServices", "processReleaseGoogleServices")) {
         dependsOn(generateGoogleServicesJson)
     }
 }

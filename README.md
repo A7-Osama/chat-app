@@ -156,6 +156,7 @@ firebase.android.apiKey=YOUR_ANDROID_FIREBASE_API_KEY
 ```
 
 `android/app/google-services.json` is generated at build time from `android/app/google-services.template.json`.
+If the key is missing, Android builds fail with a message asking you to set `FIREBASE_ANDROID_API_KEY` or `firebase.android.apiKey`.
 
 ### 4) Run the app
 
