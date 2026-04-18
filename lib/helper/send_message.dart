@@ -1,7 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:a7_chat/constants.dart';
 import 'package:a7_chat/models/send_msg_model.dart';
-import 'package:a7_chat/screens/chat_page.dart';
 
 void sendMessage(SendMsgModel sndMsg) {
   // String data = sndMsg.controller!.text; //controller.text;

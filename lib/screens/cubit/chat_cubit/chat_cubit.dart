@@ -1,7 +1,7 @@
 import 'package:a7_chat/constants.dart';
 import 'package:a7_chat/models/messages_model.dart';
 import 'package:a7_chat/models/send_msg_model.dart';
-import 'package:bloc/bloc.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:meta/meta.dart';
@@ -34,7 +34,7 @@ class ChatCubit extends Cubit<ChatState> {
         sndMsg.fn!.requestFocus();
         emit(ChatInitial());
       } on Exception catch (e) {
-        // TODO
+        throw 'Failed to add user: $e';
       }
     }
   }
