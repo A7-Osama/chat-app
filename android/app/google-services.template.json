@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBlHdUhNUlOtgDSSm7goLfGB7XlHK1xbHc"
+          "current_key": "__FIREBASE_ANDROID_API_KEY__"
         }
       ],
       "services": {
